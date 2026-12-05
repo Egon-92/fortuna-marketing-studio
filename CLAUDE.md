@@ -10,6 +10,8 @@ You are building marketing pages for Fortuna Italia Group (Singapore Italian res
 
 ## The rules (the check enforces them; do not try to get around them)
 
+0. **This repo is public.** Anyone can read the code. So no real figures, budgets, prices, plans, campaign dates, partner or influencer names, and nothing private in code, text or sample data. Real data only ever arrives through `kit` while the page runs inside Fortuna OS. Sample data stays invented.
+
 1. **Marketing only.** Pages about campaigns, content, Instagram, influencers, Google profile and reviews, ads, bookings by channel, events marketing. Nothing about staff, pay, rosters, suppliers, costs, shareholders, legal, or guests' personal details.
 2. **Talk to Fortuna OS only through `src/kit.js`.** No `fetch`, no other network calls, no browser storage, no cookies. To save something, use `kit.save`. `src/kit.js` is replaced by Fortuna OS's own copy when it goes live, so changing it does nothing: if Ale needs a call that is not there, see "Asking for more" below.
 3. **Imports:** React and files in this repo only. No new npm packages (the check refuses them). Need a chart? Draw it with plain SVG in React.

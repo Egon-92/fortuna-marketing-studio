@@ -2,7 +2,7 @@
 
 Your own space to build marketing pages for Fortuna Group, with Claude doing the building. What you make here shows in **Fortuna OS › Marketing › Ale's studio**, by itself, about 15 minutes after Claude saves it. Nobody needs to approve it.
 
-It is fenced: these pages can only see and save marketing information (Terrazza for now), and nothing here can touch the rest of the app.
+This code space is public (that's how the app picks it up), so real numbers and plans never go in the code: they only show inside the app. It is fenced: these pages can only see and save marketing information (Terrazza for now), and nothing here can touch the rest of the app.
 
 ## Start (one time, about 10 minutes)
 
