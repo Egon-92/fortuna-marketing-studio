@@ -1,0 +1,31 @@
+/* Fortuna OS look. Keep these colours and the Inter font so the studio feels like the rest of the app. */
+:root {
+  --bg: #faf9f5; --panel: #ffffff; --text: #1f1e1d; --muted: #6b6a64; --line: #e8e6dc; --accent: #c96442;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #262624; --panel: #30302e; --text: #f5f4ed; --muted: #b0aea5; --line: #3d3d3a; --accent: #d97757; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 Inter, system-ui, sans-serif; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 16px; }
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 14px; }
+.tab { min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font: 500 14px Inter, sans-serif; cursor: pointer; white-space: nowrap; }
+.tab.on { background: var(--text); color: var(--bg); border-color: var(--text); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
+.card h2 { font: 500 16px Inter, sans-serif; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 10px; font-size: 13px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.tile b { display: block; font: 600 24px Inter, sans-serif; }
+.tile span { color: var(--muted); font-size: 13px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.rows li:first-child { border-top: 0; }
+.muted { color: var(--muted); }
+.btn { min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: #fff; font: 500 15px Inter, sans-serif; cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--accent); }
+.field { min-height: 44px; border: 1px solid var(--line); border-radius: 10px; padding: 0 12px; font: 15px Inter, sans-serif; background: var(--bg); color: var(--text); width: 100%; }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; align-items: end; }
+.skel { height: 120px; border-radius: var(--radius); background: linear-gradient(90deg, var(--line), var(--panel), var(--line)); background-size: 200% 100%; animation: sk 1.2s infinite; }
+@keyframes sk { to { background-position: -200% 0; } }

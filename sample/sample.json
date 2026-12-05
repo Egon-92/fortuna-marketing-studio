@@ -1,0 +1,349 @@
+{
+ "_note": "INVENTED sample figures for building offline. Never real guests, never real numbers.",
+ "me": {
+  "role": "marketing_lead",
+  "name": "Alessandra",
+  "venues": [
+   "terrazza"
+  ]
+ },
+ "bookings": {
+  "ok": true,
+  "venue": "fortuna-terrazza",
+  "weeks": [
+   {
+    "week": "2026-10-12",
+    "total": {
+     "bookings": 85
+    },
+    "channels": {
+     "Google": {
+      "bookings": 30
+     },
+     "Website": {
+      "bookings": 15
+     },
+     "Instagram": {
+      "bookings": 10
+     },
+     "WhatsApp": {
+      "bookings": 11
+     },
+     "Phone": {
+      "bookings": 7
+     },
+     "Walk-in": {
+      "bookings": 3
+     },
+     "Other platforms": {
+      "bookings": 7
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-10-19",
+    "total": {
+     "bookings": 88
+    },
+    "channels": {
+     "Google": {
+      "bookings": 38
+     },
+     "Website": {
+      "bookings": 11
+     },
+     "Instagram": {
+      "bookings": 12
+     },
+     "WhatsApp": {
+      "bookings": 8
+     },
+     "Phone": {
+      "bookings": 8
+     },
+     "Walk-in": {
+      "bookings": 4
+     },
+     "Other platforms": {
+      "bookings": 5
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-10-26",
+    "total": {
+     "bookings": 98
+    },
+    "channels": {
+     "Google": {
+      "bookings": 46
+     },
+     "Website": {
+      "bookings": 14
+     },
+     "Instagram": {
+      "bookings": 9
+     },
+     "WhatsApp": {
+      "bookings": 10
+     },
+     "Phone": {
+      "bookings": 6
+     },
+     "Walk-in": {
+      "bookings": 5
+     },
+     "Other platforms": {
+      "bookings": 6
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-11-02",
+    "total": {
+     "bookings": 90
+    },
+    "channels": {
+     "Google": {
+      "bookings": 34
+     },
+     "Website": {
+      "bookings": 17
+     },
+     "Instagram": {
+      "bookings": 11
+     },
+     "WhatsApp": {
+      "bookings": 7
+     },
+     "Phone": {
+      "bookings": 8
+     },
+     "Walk-in": {
+      "bookings": 4
+     },
+     "Other platforms": {
+      "bookings": 7
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-11-09",
+    "total": {
+     "bookings": 94
+    },
+    "channels": {
+     "Google": {
+      "bookings": 42
+     },
+     "Website": {
+      "bookings": 13
+     },
+     "Instagram": {
+      "bookings": 13
+     },
+     "WhatsApp": {
+      "bookings": 9
+     },
+     "Phone": {
+      "bookings": 6
+     },
+     "Walk-in": {
+      "bookings": 4
+     },
+     "Other platforms": {
+      "bookings": 5
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-11-16",
+    "total": {
+     "bookings": 85
+    },
+    "channels": {
+     "Google": {
+      "bookings": 30
+     },
+     "Website": {
+      "bookings": 15
+     },
+     "Instagram": {
+      "bookings": 10
+     },
+     "WhatsApp": {
+      "bookings": 11
+     },
+     "Phone": {
+      "bookings": 7
+     },
+     "Walk-in": {
+      "bookings": 3
+     },
+     "Other platforms": {
+      "bookings": 7
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 0
+    }
+   },
+   {
+    "week": "2026-11-23",
+    "total": {
+     "bookings": 88
+    },
+    "channels": {
+     "Google": {
+      "bookings": 38
+     },
+     "Website": {
+      "bookings": 11
+     },
+     "Instagram": {
+      "bookings": 12
+     },
+     "WhatsApp": {
+      "bookings": 8
+     },
+     "Phone": {
+      "bookings": 8
+     },
+     "Walk-in": {
+      "bookings": 4
+     },
+     "Other platforms": {
+      "bookings": 5
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 2
+    }
+   },
+   {
+    "week": "2026-11-30",
+    "total": {
+     "bookings": 98
+    },
+    "channels": {
+     "Google": {
+      "bookings": 46
+     },
+     "Website": {
+      "bookings": 14
+     },
+     "Instagram": {
+      "bookings": 9
+     },
+     "WhatsApp": {
+      "bookings": 10
+     },
+     "Phone": {
+      "bookings": 6
+     },
+     "Walk-in": {
+      "bookings": 5
+     },
+     "Other platforms": {
+      "bookings": 6
+     },
+     "Staff / other": {
+      "bookings": 2
+     }
+    },
+    "viaEgon": {
+     "bookings": 2
+    }
+   }
+  ],
+  "unmatchedLabels": []
+ },
+ "stages": {
+  "calendar": [
+   "planned",
+   "waiting",
+   "approved",
+   "out",
+   "cancelled"
+  ],
+  "influencers": [
+   "proposed",
+   "booked",
+   "visited",
+   "posted",
+   "results"
+  ]
+ },
+ "lists": {
+  "calendar": [
+   {
+    "id": "sample1",
+    "date": "2026-12-12",
+    "venue": "terrazza",
+    "title": "Christmas aperitivo reel",
+    "channel": "Instagram",
+    "owner": "Alessandra",
+    "status": "planned",
+    "note": ""
+   },
+   {
+    "id": "sample2",
+    "date": "2026-12-20",
+    "venue": "terrazza",
+    "title": "New Year menu post",
+    "channel": "Instagram + Google",
+    "owner": "Egon",
+    "decideBy": "2026-12-15",
+    "status": "waiting",
+    "note": ""
+   }
+  ],
+  "influencers": [
+   {
+    "id": "sample3",
+    "name": "Sample Creator",
+    "handle": "samplecreator",
+    "venue": "terrazza",
+    "stage": "proposed",
+    "approved": false,
+    "note": ""
+   }
+  ]
+ }
+}
