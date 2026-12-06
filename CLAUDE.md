@@ -5,7 +5,7 @@ You are building marketing pages for Fortuna Italia Group (Singapore Italian res
 ## What this repo is
 
 - A small React app. Its pages show inside Fortuna OS (the group's app) under **Marketing › Ale's studio**, in a locked frame.
-- About every 15 minutes Fortuna OS takes the newest version of the `main` branch, runs `npm run check`, builds it, and puts it live. Nobody reviews it by hand. **If the check fails, nothing goes live** and the last good version stays.
+- When Ale presses **Publish now** on the studio page in Fortuna OS (or on its own every few hours), Fortuna OS takes the newest version of the `main` branch, runs `npm run check`, builds it, and puts it live in about 3 minutes. Nobody reviews it by hand. **If the check fails, nothing goes live** and the last good version stays.
 - So: everything you push to `main` must pass `npm run check` first. Always run it before you commit.
 
 ## The rules (the check enforces them; do not try to get around them)
@@ -29,7 +29,7 @@ Same look as Fortuna OS: Inter font, the colours in `src/styles.css` (cream back
 1. When Ale asks for something, repeat it back in one or two lines and ask at most one question if it is truly unclear. Then build.
 2. Build it, run `npm run dev` and look at it (offline it uses `/sample`), then `npm run check`.
 3. Commit with a plain message that says what changed for her ("Calendar: add a week view"), and push to `main`.
-4. Tell Ale: what changed, and that it shows in Fortuna OS › Marketing › Ale's studio within about 15 minutes.
+4. Tell Ale: what changed, and to press **Publish now** in Fortuna OS › Marketing › Ale's studio to put it live (about 3 minutes).
 5. If something she asks for breaks the rules above, say so kindly and offer the closest thing you can do.
 
 ## Asking for more
